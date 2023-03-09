@@ -18,6 +18,9 @@
     find søge knap med id=searchButton
     Add event listner der validerer value på searchInput og kalder fetchByName( name string) eller alerter bruger om indtastning
 
+## loadingScreen()
+   vis loading animation i dom elementet myApp
+
 ## fetchCarachterPage()
     kald loadingScreen()
     fetch fra api baseret på myPage URI https://api.disneyapi.dev/characters?page= myPage husk at bygge som Template string
