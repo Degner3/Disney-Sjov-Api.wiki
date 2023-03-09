@@ -28,23 +28,23 @@
     hvis vi ikke data så vis bruger at der gik noget galt kald showError("fejl 404")
 
 ## setUpNavButton()
-   create element for begge knapper
-   addEventListner til elementer, der enten ligger 1 til eller trækker 1 fra myPage og kald fetchCarachterPage()
-   append knapper til myApp
+    create element for begge knapper
+    addEventListner til elementer, der enten ligger 1 til eller trækker 1 fra myPage og kald fetchCarachterPage()
+    append knapper til myApp
 
 ## showCharacterPage(array)
-   kald setUpNavButton()
-   kvæver array med dataobjecter
-   map array vis navn og billede med template string.
+    kald setUpNavButton()
+    kvæver array med dataobjecter
+    map array vis navn og billede med template string.
 
 ## fetchByName(mySearchString)
-   kald loadingScreen()
-   kræver en string
-   bruger API endpoint filter character med URI https://api.disneyapi.dev/character?name= mySearchString
+    kald loadingScreen()
+    kræver en string
+    bruger API endpoint filter character med URI https://api.disneyapi.dev/character?name= mySearchString
 
 ## showSearchResult(array)
-   kræver array med dataobjekter
-   map array vis navn og billede mad template string
+    kræver array med dataobjekter
+    map array vis navn og billede mad template string
 
 
 
