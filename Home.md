@@ -5,11 +5,18 @@
 ## CSS id classes
     id: showAllButton
     id: MyApp
+    id: searchInput
+    id: searchButton
 
 ## setUpShowAllButton
     find vis alle knappen i DOM med id=showAllButton
     reset myPage til 1
     addEventListner skal kalde fetchCharacterPage()
+
+## setupSearchForm()
+    find input element med id=searchInput
+    find søge knap med id=searchButton
+    Add event listner der validerer value på searchInput og kalder fetchByName( name string) eller alerter bruger om indtastning
 
 ## fetchCarachterPage()
     kald loadingScreen()
@@ -26,4 +33,27 @@
    kald setUpNavButton()
    kvæver array med dataobjecter
    map array vis navn og billede med template string.
-   
+
+## fetchByName(mySearchString)
+   kald loadingScreen()
+   kræver en string
+   bruger API endpoint filter character med URI https://api.disneyapi.dev/character?name= mySearchString
+
+## showSearchResult(array)
+   kræver array med dataobjekter
+   map array vis navn og billede mad template string
+
+
+
+# HTML documentation
+   ## html til siden
+      husk at loade script med defer
+      header med h1 Disney sjov
+      footer med link til API
+
+      form element med:
+      * input felt med id searchInput
+      * button element med id searchButton
+
+      button til vis alle med id showAllButton
+      section element med id myApp til appen
